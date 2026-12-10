@@ -6469,6 +6469,1230 @@ Che cosa possiamo fare? Possiamo aiutare il ciclo del carbonio usando energie pu
 })();
 
 ;
+/* js/content/verifiche-giardino.js */
+/*
+ * «Verso la verifica» · gruppo «Il giardino segreto»: un racconto in 4 puntate per imparare a descrivere.
+ * Riadattato liberamente da «Il giardino segreto» di F. H. Burnett (1911, libero da diritti), testi scritti da Claude
+ * e rivisti dalla prof.ssa De Gaspari (2026-12-10). Livello A2+, un solo livello (lo studente non sceglie la difficoltà).
+ * I testi sono un MODELLO di scrittura (frasi brevi, parole di tutti i giorni); alla fine di ogni testo
+ * «Guarda come è scritto» mostra lo schema della descrizione. Solo la puntata 4 ha uno scritto (domande aperte)
+ * che arriva all'insegnante. Generato da giardino.md (tools: build_js.py nella cartella giardino-segreto).
+ * Gli id non vanno mai cambiati. Questo file va caricato PRIMA di verifiche.js.
+ */
+(function () {
+  const C = (window.IL2 = window.IL2 || {}).content = window.IL2.content || {};
+  C.verifiche = C.verifiche || [];
+  C.verifiche.push({
+ "id": "giardino-segreto",
+ "title": "Il giardino segreto",
+ "icon": "🌹",
+ "levels": [
+  [
+   "A2",
+   "A2+",
+   "Un racconto da leggere e da imitare"
+  ]
+ ],
+ "desc": "Un racconto in 4 puntate, da «Il giardino segreto» di F. H. Burnett. Leggi come si descrivono un luogo e una persona, poi scrivi tu.",
+ "what": [
+  "descrivere un luogo",
+  "descrivere una persona: aspetto e carattere",
+  "prima e adesso",
+  "scrivere con la scaletta"
+ ],
+ "characters": [
+  [
+   "👧",
+   "Mary",
+   "una ragazzina di dieci anni: arriva dall'India a casa dello zio"
+  ],
+  [
+   "🧑‍🍳",
+   "Martha",
+   "la cameriera: allegra, gentile e paziente"
+  ],
+  [
+   "🧑‍🌾",
+   "Ben",
+   "il vecchio giardiniere: sembra antipatico, ma è buono"
+  ],
+  [
+   "🐦",
+   "Dickon",
+   "il fratello di Martha: parla con gli animali"
+  ],
+  [
+   "🎩",
+   "Lo zio",
+   "Archibald Craven: è triste da tanti anni"
+  ]
+ ],
+ "guide": {
+  "title": "Come leggere questi testi",
+  "points": [
+   [
+    "📖",
+    "Un modello",
+    "Questi testi sono un modello: dopo, prova a scrivere così anche tu."
+   ],
+   [
+    "🔎",
+    "Guarda come è scritto",
+    "Alla fine di ogni testo c'è lo schema della descrizione, con le frasi del testo come esempio."
+   ],
+   [
+    "✏️",
+    "Frasi brevi",
+    "Ogni frase dice una cosa sola e finisce con un punto."
+   ],
+   [
+    "✅",
+    "Rileggi",
+    "Prima di mandare: controlla le doppie (bello, palla) e le vocali (e o i, o o u)."
+   ]
+  ]
+ },
+ "aperte": {
+  "gs-cambia": [
+   "Pensa a un posto speciale per te: una stanza, un giardino, una strada, un posto della tua città o del tuo paese. Inizia così: «Il mio posto speciale è…» (che cos'è? dove si trova?)",
+   "Com'è? Inizia con «È…» e usa almeno 2 aggettivi (grande, piccolo, luminoso, silenzioso…).",
+   "Che cosa c'è? Inizia con «Davanti / dietro / vicino a … c'è / ci sono…».",
+   "Che cosa fai lì? Inizia con «Lì di solito io…».",
+   "Che cosa provi? Inizia con «Mi piace perché…». Prima di mandare, rileggi: ogni frase finisce con un punto? Hai controllato le doppie e le vocali?"
+  ]
+ },
+ "texts": [
+  {
+   "id": "gs-casa",
+   "level": "A2",
+   "levelLabel": "A2+",
+   "cap": "Descrivere un luogo",
+   "title": "La grande casa",
+   "icon": "🏰",
+   "rich": true,
+   "before": "Pensa alla prima volta in una casa nuova. Che cosa hai guardato per prima cosa?",
+   "text": "Mary Lennox aveva dieci anni. Era nata in India, ma adesso non aveva più una famiglia e doveva vivere in Inghilterra, a casa di uno zio. Lo zio si chiamava Archibald Craven e Mary non lo conosceva.\nÈ arrivata di sera, dopo un lungo viaggio in treno e in carrozza. La casa era enorme, vecchia e grigia. Aveva cento stanze, ma quasi tutte erano chiuse a chiave. Davanti alla casa c'era un grande cortile di pietra. Dietro la casa c'erano tanti giardini, divisi da muri alti.\nLa camera di Mary era in fondo a un lungo corridoio buio. Era una stanza grande e fredda. Sulle pareti c'erano quadri vecchi e tristi. Il letto era vicino alla finestra e davanti al letto c'era un camino con il fuoco acceso.\nDalla finestra Mary vedeva la brughiera: una terra grande e vuota, senza alberi, con l'erba bassa e marrone. Il vento soffiava sempre forte. «Che posto brutto» ha pensato Mary.\nLa mattina dopo Mary ha conosciuto la signora Medlock, che comandava i servitori della casa. Era una donna grande e severa, con un vestito nero e un mazzo di chiavi alla cintura. «Tuo zio non vuole vedere nessuno» le ha detto. «Non puoi entrare nelle stanze chiuse. Puoi giocare fuori, nei giardini.»\nCosì Mary è uscita. Intorno alla casa c'erano orti con le verdure, prati lunghi e vialetti di sassi bianchi. Ogni giardino aveva un muro alto e una porta verde. Mary ha aperto tutte le porte, una dopo l'altra. Ma in un punto il muro continuava, lungo e coperto di edera, e non c'era nessuna porta. «Strano» ha pensato. «Che cosa c'è dietro questo muro?»\n## Guarda come è scritto: descrivere un luogo\n- L'insieme: com'è il posto? → «La casa era enorme, vecchia e grigia.» (3 aggettivi)\n- Che cosa c'è e dove: → «Davanti alla casa c'era un grande cortile. Dietro la casa c'erano tanti giardini.» (c'è / ci sono + preposizione di luogo)\n- I dettagli: → «Il letto era vicino alla finestra.»\n- Che cosa provo: → «Che posto brutto» ha pensato Mary.\nOgni frase dice una cosa sola e finisce con un punto.",
+   "glossary": [
+    [
+     "enorme ≠ minuscolo",
+     "molto grande ≠ molto piccolo",
+     "enorme"
+    ],
+    [
+     "chiuso a chiave",
+     "che non si può aprire senza la chiave",
+     "chiuse a chiave"
+    ],
+    [
+     "il cortile",
+     "lo spazio aperto davanti o dentro una casa",
+     "cortile"
+    ],
+    [
+     "il corridoio",
+     "il passaggio lungo che porta alle stanze",
+     "corridoio"
+    ],
+    [
+     "buio ≠ luminoso",
+     "senza luce ≠ con tanta luce",
+     "buio"
+    ],
+    [
+     "il camino",
+     "il posto in casa dove si accende il fuoco",
+     "camino"
+    ],
+    [
+     "la brughiera",
+     "una terra larga, senza alberi, con erba bassa",
+     "brughiera"
+    ]
+   ],
+   "lessico": [
+    {
+     "t": "match",
+     "prompt": "Abbina la parola e il significato",
+     "pairs": [
+      [
+       "il cortile",
+       "lo spazio aperto davanti a una casa"
+      ],
+      [
+       "il corridoio",
+       "il passaggio lungo che porta alle stanze"
+      ],
+      [
+       "il camino",
+       "il posto dove si accende il fuoco"
+      ],
+      [
+       "la brughiera",
+       "una terra larga, senza alberi"
+      ],
+      [
+       "chiuso a chiave",
+       "non si può aprire senza la chiave"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "prompt": "Abbina i contrari",
+     "pairs": [
+      [
+       "enorme",
+       "minuscolo"
+      ],
+      [
+       "buio",
+       "luminoso"
+      ],
+      [
+       "vecchio",
+       "nuovo"
+      ],
+      [
+       "freddo",
+       "caldo"
+      ]
+     ]
+    },
+    {
+     "t": "gap",
+     "q": "La casa era ___ : aveva cento stanze!",
+     "a": [
+      "enorme",
+      "grande"
+     ]
+    },
+    {
+     "t": "gap",
+     "q": "Il corridoio era ___ : non c'era luce.",
+     "a": [
+      "buio"
+     ]
+    },
+    {
+     "t": "mc",
+     "q": "«Una stanza luminosa» è una stanza…",
+     "o": [
+      "con tanta luce",
+      "senza luce",
+      "molto piccola"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Quale parola descrive un luogo?",
+     "o": [
+      "grigio",
+      "arrabbiata",
+      "curiosa"
+     ],
+     "a": 0
+    }
+   ],
+   "grammatica": {
+    "title": "Dove si trova? Le preposizioni di luogo",
+    "theory": "<p>Per dire <b>dove</b> sono le cose usiamo <b>c'è / ci sono</b> + una preposizione di luogo:</p><table><tr><th>preposizione</th><th>esempio</th></tr><tr><td>davanti a</td><td><i>Davanti <b>alla</b> casa c'era un cortile.</i></td></tr><tr><td>dietro</td><td><i>Dietro la casa c'erano tanti giardini.</i></td></tr><tr><td>vicino a</td><td><i>Il letto era vicino <b>alla</b> finestra.</i></td></tr><tr><td>in fondo a</td><td><i>La camera era in fondo <b>al</b> corridoio.</i></td></tr><tr><td>su (sul, sulla, sulle…)</td><td><i><b>Sulle</b> pareti c'erano quadri.</i></td></tr><tr><td>intorno a</td><td><i>Intorno <b>alla</b> casa c'erano orti.</i></td></tr></table><p>Attenzione: <b>a + la = alla</b>, <b>a + il = al</b>, <b>su + le = sulle</b>.</p><p>Per descrivere un luogo: prima l'insieme (com'è il posto), poi che cosa c'è e dove, poi i dettagli, alla fine che cosa provi.</p>",
+    "items": [
+     {
+      "t": "mc",
+      "q": "Il cortile è ___ casa.",
+      "o": [
+       "davanti alla",
+       "sopra la",
+       "dentro la"
+      ],
+      "a": 0,
+      "topic": "preposizioni-articolate"
+     },
+     {
+      "t": "mc",
+      "q": "I giardini sono ___ casa.",
+      "o": [
+       "dietro la",
+       "sotto la",
+       "sulla"
+      ],
+      "a": 0,
+      "topic": "preposizioni"
+     },
+     {
+      "t": "mc",
+      "q": "La camera di Mary è ___ corridoio.",
+      "o": [
+       "in fondo al",
+       "sotto il",
+       "sul"
+      ],
+      "a": 0,
+      "topic": "preposizioni-articolate"
+     },
+     {
+      "t": "mc",
+      "q": "Il letto è ___ finestra.",
+      "o": [
+       "vicino alla",
+       "vicino la",
+       "vicino di"
+      ],
+      "a": 0,
+      "topic": "preposizioni-articolate"
+     },
+     {
+      "t": "mc",
+      "q": "Il camino è ___ letto.",
+      "o": [
+       "davanti al",
+       "davanti il",
+       "davanti di"
+      ],
+      "a": 0,
+      "topic": "preposizioni-articolate"
+     },
+     {
+      "t": "mc",
+      "q": "I quadri sono ___ pareti.",
+      "o": [
+       "sulle",
+       "nelle",
+       "delle"
+      ],
+      "a": 0,
+      "topic": "preposizioni-articolate"
+     },
+     {
+      "t": "gap",
+      "q": "Intorno ___ casa c'erano orti e prati. (a + la)",
+      "a": [
+       "alla"
+      ],
+      "topic": "preposizioni-articolate"
+     },
+     {
+      "t": "gap",
+      "q": "Davanti ___ letto c'è un camino. (a + il)",
+      "a": [
+       "al"
+      ],
+      "topic": "preposizioni-articolate"
+     },
+     {
+      "t": "mc",
+      "q": "Completa: «Nella stanza ___ un letto e due quadri.»",
+      "o": [
+       "ci sono",
+       "c'è",
+       "è"
+      ],
+      "a": 0,
+      "topic": "ce-ci-sono"
+     },
+     {
+      "t": "order",
+      "words": [
+       "La camera è grande e fredda.",
+       "Il letto è vicino alla finestra.",
+       "Davanti al letto c'è un camino.",
+       "Mary si sente sola."
+      ],
+      "a": "La camera è grande e fredda. Il letto è vicino alla finestra. Davanti al letto c'è un camino. Mary si sente sola.",
+      "topic": "connettivi-base"
+     }
+    ]
+   },
+   "comprensione": [
+    {
+     "t": "tf",
+     "q": "La casa dello zio è piccola e nuova.",
+     "a": false,
+     "exp": "La casa è enorme, vecchia e grigia."
+    },
+    {
+     "t": "tf",
+     "q": "Molte stanze sono chiuse a chiave.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "La camera di Mary è calda e luminosa.",
+     "a": false,
+     "exp": "È grande e fredda, in fondo a un corridoio buio."
+    },
+    {
+     "t": "tf",
+     "q": "Nella brughiera ci sono tanti alberi.",
+     "a": false,
+     "exp": "È una terra vuota, senza alberi."
+    },
+    {
+     "t": "tf",
+     "q": "A Mary il posto non piace.",
+     "a": true
+    },
+    {
+     "t": "mc",
+     "q": "Chi è la signora Medlock?",
+     "o": [
+      "la donna che comandava i servitori",
+      "la zia di Mary",
+      "una cameriera giovane"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Che cosa non può fare Mary?",
+     "o": [
+      "entrare nelle stanze chiuse",
+      "giocare nei giardini",
+      "uscire di casa"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Che cosa trova di strano Mary alla fine?",
+     "o": [
+      "un muro lungo senza porta",
+      "una porta verde aperta",
+      "un orto senza verdure"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "gs-martha",
+   "level": "A2",
+   "levelLabel": "A2+",
+   "cap": "Descrivere una persona",
+   "title": "Mary e Martha",
+   "icon": "👧",
+   "rich": true,
+   "before": "Conosci una persona che sembra antipatica ma poi è simpatica?",
+   "text": "La mattina dopo, una ragazza è entrata nella camera di Mary per accendere il fuoco. Si chiamava Martha ed era la cameriera.\nMartha aveva diciannove anni. Era alta e robusta, con le guance rosse e gli occhi azzurri. Aveva i capelli castani, raccolti sotto una cuffia bianca. Rideva spesso e parlava tanto. Era allegra, gentile e molto paziente.\nMary, invece, era piccola e magra. Aveva il viso pallido, i capelli biondi e sottili e la bocca sempre chiusa, come una persona arrabbiata. In India aveva sempre avuto servitori che facevano tutto per lei. Per questo era viziata e maleducata: non diceva mai «per favore» e non diceva mai «grazie».\n«Vestimi!» ha detto Mary.\nMartha l'ha guardata e ha riso. «Ma tu hai dieci anni! Puoi vestirti da sola.»\nMary si è arrabbiata. Ma Martha non si è offesa. Le ha raccontato della sua famiglia: dodici fratelli in una piccola casa nella brughiera, e un fratello speciale, Dickon, che parlava con gli animali. Mary ascoltava in silenzio. Per la prima volta era curiosa.\nNel pomeriggio, nell'orto, Mary ha incontrato un vecchio giardiniere, Ben. Era basso e un po' curvo, con la barba grigia, la pelle scura per il sole e le mani grandi e piene di terra. Sembrava antipatico: parlava poco e non sorrideva mai. «Che cosa vuoi?» ha chiesto a Mary.\nIn quel momento un piccolo uccello con il petto rosso si è fermato su un ramo vicino a loro. Ben l'ha guardato e il suo viso è cambiato: era dolce, quasi allegro. «Questo è il mio amico pettirosso» ha detto. «Viene sempre da me. Vive nel giardino dietro il muro, quello dove nessuno può entrare.» Mary ha capito che Ben sembrava antipatico, ma era buono.\n## Guarda come è scritto: descrivere una persona\n- Chi è: nome, età, che cosa fa. → «Si chiamava Martha. Era la cameriera. Aveva diciannove anni.»\n- L'aspetto, con è e ha: → «Era alta e robusta. Aveva le guance rosse e gli occhi azzurri.»\n- Il carattere, con un esempio: → «Era allegra: rideva spesso.» «Era maleducata: non diceva mai grazie.»\n- Il confronto, con invece o ma: → «Mary, invece, era piccola e magra.» «Sembrava antipatico, ma era buono.»",
+   "glossary": [
+    [
+     "robusto ≠ magro",
+     "grande e forte ≠ con poco peso",
+     "robusta"
+    ],
+    [
+     "pallido",
+     "con il viso bianco, senza colore",
+     "pallido"
+    ],
+    [
+     "viziato",
+     "abituato ad avere sempre tutto quello che vuole",
+     "viziata"
+    ],
+    [
+     "maleducato ≠ educato",
+     "che non dice grazie e per favore ≠ gentile con le persone",
+     "maleducata"
+    ],
+    [
+     "paziente ≠ impaziente",
+     "che aspetta con calma ≠ che non sa aspettare",
+     "paziente"
+    ],
+    [
+     "offendersi",
+     "sentirsi male per una parola o un'azione di un altro",
+     "offesa"
+    ],
+    [
+     "curioso",
+     "che vuole sapere cose nuove",
+     "curiosa"
+    ]
+   ],
+   "lessico": [
+    {
+     "t": "mc",
+     "q": "«alta» è…",
+     "o": [
+      "aspetto",
+      "carattere"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«allegra» è…",
+     "o": [
+      "carattere",
+      "aspetto"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«pallido» è…",
+     "o": [
+      "aspetto",
+      "carattere"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«viziata» è…",
+     "o": [
+      "carattere",
+      "aspetto"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«robusta» è…",
+     "o": [
+      "aspetto",
+      "carattere"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«paziente» è…",
+     "o": [
+      "carattere",
+      "aspetto"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«gli occhi azzurri» sono…",
+     "o": [
+      "aspetto",
+      "carattere"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«curiosa» è…",
+     "o": [
+      "carattere",
+      "aspetto"
+     ],
+     "a": 0
+    },
+    {
+     "t": "match",
+     "prompt": "Abbina i contrari",
+     "pairs": [
+      [
+       "allegra",
+       "triste"
+      ],
+      [
+       "gentile",
+       "maleducata"
+      ],
+      [
+       "paziente",
+       "impaziente"
+      ],
+      [
+       "robusta",
+       "magra"
+      ],
+      [
+       "alta",
+       "bassa"
+      ]
+     ]
+    },
+    {
+     "t": "mc",
+     "q": "Una persona «viziata»…",
+     "o": [
+      "vuole sempre tutto quello che vuole",
+      "aiuta sempre gli altri",
+      "ha i capelli biondi"
+     ],
+     "a": 0
+    }
+   ],
+   "grammatica": {
+    "title": "Descrivere una persona: è o ha?",
+    "theory": "<p>Per l'<b>aspetto</b> e il <b>carattere</b> usiamo <b>essere</b> + aggettivo:</p><p><i>Martha <b>è</b> alta e robusta. Mary <b>è</b> piccola e magra. Martha <b>è</b> allegra.</i></p><p>Per le parti del corpo e l'età usiamo <b>avere</b>:</p><p><i>Martha <b>ha</b> diciannove anni. <b>Ha</b> le guance rosse e gli occhi azzurri.</i></p><p>Nel racconto al passato: <b>era</b> / <b>aveva</b>.</p><p>Per il carattere scrivi anche <b>un esempio</b>: <i>Era allegra: <b>rideva spesso</b>.</i></p><p>Per confrontare due persone usa <b>invece</b> o <b>ma</b>: <i>Mary, <b>invece</b>, era piccola. Sembrava antipatico, <b>ma</b> era buono.</i></p>",
+    "items": [
+     {
+      "t": "mc",
+      "q": "Martha ___ diciannove anni.",
+      "o": [
+       "ha",
+       "è"
+      ],
+      "a": 0,
+      "topic": "avere"
+     },
+     {
+      "t": "mc",
+      "q": "Mary ___ piccola e magra.",
+      "o": [
+       "è",
+       "ha"
+      ],
+      "a": 0,
+      "topic": "essere"
+     },
+     {
+      "t": "mc",
+      "q": "Martha ___ gli occhi azzurri.",
+      "o": [
+       "ha",
+       "è"
+      ],
+      "a": 0,
+      "topic": "avere"
+     },
+     {
+      "t": "mc",
+      "q": "Mary ___ il viso pallido.",
+      "o": [
+       "ha",
+       "è"
+      ],
+      "a": 0,
+      "topic": "avere"
+     },
+     {
+      "t": "mc",
+      "q": "Martha ___ allegra e paziente.",
+      "o": [
+       "è",
+       "ha"
+      ],
+      "a": 0,
+      "topic": "essere"
+     },
+     {
+      "t": "mc",
+      "q": "Ben ___ la barba grigia.",
+      "o": [
+       "aveva",
+       "era"
+      ],
+      "a": 0,
+      "topic": "avere"
+     },
+     {
+      "t": "mc",
+      "q": "Martha era alta. Mary, ___, era piccola.",
+      "o": [
+       "invece",
+       "perché",
+       "quando"
+      ],
+      "a": 0,
+      "topic": "connettivi-base"
+     },
+     {
+      "t": "mc",
+      "q": "Ben sembrava antipatico, ___ era buono.",
+      "o": [
+       "ma",
+       "e",
+       "quindi"
+      ],
+      "a": 0,
+      "topic": "connettivi-base"
+     },
+     {
+      "t": "mc",
+      "q": "Martha è allegra. Anche Ben, con il pettirosso, è ___ .",
+      "o": [
+       "allegro",
+       "allegra",
+       "allegri"
+      ],
+      "a": 0,
+      "topic": "aggettivi"
+     },
+     {
+      "t": "order",
+      "words": [
+       "Mary",
+       "aveva",
+       "i",
+       "capelli",
+       "biondi"
+      ],
+      "a": "Mary aveva i capelli biondi",
+      "topic": "avere"
+     }
+    ]
+   },
+   "comprensione": [
+    {
+     "t": "mc",
+     "q": "Chi ha le guance rosse e ride sempre?",
+     "o": [
+      "Martha",
+      "Mary",
+      "Ben"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Chi è magra, pallida e spesso arrabbiata?",
+     "o": [
+      "Mary",
+      "Martha",
+      "Dickon"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Chi parla con gli animali?",
+     "o": [
+      "Dickon",
+      "Ben",
+      "Martha"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Chi ha la barba grigia e sembra antipatico, ma è buono?",
+     "o": [
+      "Ben",
+      "Dickon",
+      "lo zio"
+     ],
+     "a": 0
+    },
+    {
+     "t": "tf",
+     "q": "Mary dice sempre «grazie».",
+     "a": false,
+     "exp": "Non diceva mai «per favore» e «grazie»."
+    },
+    {
+     "t": "tf",
+     "q": "Martha si offende quando Mary si arrabbia.",
+     "a": false
+    },
+    {
+     "t": "tf",
+     "q": "Martha ha dodici fratelli.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Il pettirosso è un amico di Ben.",
+     "a": true
+    }
+   ]
+  },
+  {
+   "id": "gs-giardino",
+   "level": "A2",
+   "levelLabel": "A2+",
+   "cap": "Un luogo prima e adesso",
+   "title": "Il giardino chiuso",
+   "icon": "🗝️",
+   "rich": true,
+   "before": "Hai un posto speciale, un posto solo tuo? Com'è?",
+   "text": "Martha ha raccontato a Mary un segreto: nella casa c'era un giardino chiuso. Era il giardino della zia, la moglie di Archibald. Dieci anni fa la zia è morta. Lo zio, molto triste, ha chiuso la porta e ha nascosto la chiave.\nUn giorno Mary camminava nei giardini e ha visto un piccolo uccello con il petto rosso: un pettirosso. L'uccello saltava sulla terra, vicino a un muro. Lì, sotto le foglie, Mary ha trovato una vecchia chiave. Il giorno dopo il vento ha mosso l'edera sul muro e dietro l'edera Mary ha visto una porta di legno.\nHa girato la chiave e la porta si è aperta. Il giardino era grande e silenzioso. Gli alberi erano secchi, l'erba era alta e gialla, le rose erano grigie e senza foglie. Sembrava tutto morto.\nMary non voleva dire il segreto a nessuno. Ma pochi giorni dopo ha conosciuto Dickon, il fratello di Martha. Aveva dodici anni, i capelli rossi e ricci, il naso piccolo e gli occhi azzurri come il cielo. Era sempre tranquillo e sorridente e intorno a lui c'erano sempre animali: un cane, una volpe, tanti uccelli. Mary si è fidata di lui e gli ha mostrato il giardino.\nDickon ha preso un ramo e l'ha tagliato con il coltello. «Guarda!» ha detto. «Dentro è ancora verde. Il giardino non è morto. Dorme.»\nMary e Dickon hanno lavorato nel giardino ogni giorno per settimane. Hanno tolto l'erba secca e hanno piantato semi. Poi è arrivata la primavera. Adesso il giardino è verde e pieno di colori. Ci sono rose rosse e rosa, l'erba è morbida e gli uccelli cantano sugli alberi.\n## Guarda come è scritto: un luogo prima e adesso\n- Prima, con l'imperfetto: → «Gli alberi erano secchi. L'erba era alta e gialla.»\n- Che cosa succede, con il passato prossimo: → «Hanno tolto l'erba secca. Hanno piantato semi.»\n- Adesso, con il presente: → «Adesso il giardino è verde. Ci sono rose rosse.»\nLe parole «prima», «poi» e «adesso» aiutano chi legge a capire il tempo.",
+   "glossary": [
+    [
+     "nascondere",
+     "mettere una cosa dove nessuno la vede",
+     "nascosto"
+    ],
+    [
+     "il pettirosso",
+     "un piccolo uccello con il petto rosso",
+     "pettirosso"
+    ],
+    [
+     "l'edera",
+     "una pianta verde che sale sui muri",
+     "edera"
+    ],
+    [
+     "secco ≠ fresco",
+     "senza acqua, morto (per una pianta) ≠ pieno di vita",
+     "secchi"
+    ],
+    [
+     "silenzioso ≠ rumoroso",
+     "senza rumore ≠ con tanto rumore",
+     "silenzioso"
+    ],
+    [
+     "piantare un seme",
+     "mettere nella terra il piccolo inizio di una pianta",
+     "piantato semi"
+    ],
+    [
+     "morbido ≠ duro",
+     "che si piega ed è piacevole da toccare ≠ rigido",
+     "morbida"
+    ]
+   ],
+   "lessico": [
+    {
+     "t": "match",
+     "prompt": "Abbina la parola e il significato",
+     "pairs": [
+      [
+       "nascondere",
+       "mettere una cosa dove nessuno la vede"
+      ],
+      [
+       "il pettirosso",
+       "un piccolo uccello con il petto rosso"
+      ],
+      [
+       "l'edera",
+       "una pianta verde che sale sui muri"
+      ],
+      [
+       "piantare un seme",
+       "mettere nella terra l'inizio di una pianta"
+      ]
+     ]
+    },
+    {
+     "t": "match",
+     "prompt": "Abbina i contrari",
+     "pairs": [
+      [
+       "secco",
+       "fresco"
+      ],
+      [
+       "silenzioso",
+       "rumoroso"
+      ],
+      [
+       "morbido",
+       "duro"
+      ],
+      [
+       "morto",
+       "vivo"
+      ]
+     ]
+    },
+    {
+     "t": "gap",
+     "q": "Prima le piante erano ___ : senza acqua.",
+     "a": [
+      "secche"
+     ]
+    },
+    {
+     "t": "gap",
+     "q": "Mary trova la chiave sotto le ___ .",
+     "a": [
+      "foglie"
+     ]
+    },
+    {
+     "t": "mc",
+     "q": "Un giardino «silenzioso» è un giardino…",
+     "o": [
+      "senza rumore",
+      "pieno di uccelli",
+      "molto grande"
+     ],
+     "a": 0
+    }
+   ],
+   "grammatica": {
+    "title": "Prima e adesso: imperfetto, passato prossimo, presente",
+    "theory": "<p>Per descrivere un luogo che cambia usiamo tre tempi:</p><table><tr><th>quando</th><th>tempo</th><th>esempio</th></tr><tr><td>prima (com'era)</td><td>imperfetto</td><td><i>Gli alberi <b>erano</b> secchi. L'erba <b>era</b> gialla.</i></td></tr><tr><td>che cosa succede</td><td>passato prossimo</td><td><i><b>Hanno tolto</b> l'erba secca. <b>Hanno piantato</b> semi.</i></td></tr><tr><td>adesso (com'è)</td><td>presente</td><td><i>Adesso il giardino <b>è</b> verde. <b>Ci sono</b> rose rosse.</i></td></tr></table><p>Le parole <b>prima</b>, <b>poi</b> e <b>adesso</b> aiutano chi legge a capire il tempo.</p><p>Per una frase più ricca aggiungi un pezzo alla volta: <i>C'è un giardino → C'è un giardino grande e segreto → C'è un giardino grande e segreto dietro un muro.</i></p>",
+    "items": [
+     {
+      "t": "mc",
+      "q": "Prima il giardino ___ grigio.",
+      "o": [
+       "era",
+       "è",
+       "è stato"
+      ],
+      "a": 0,
+      "topic": "imperfetto"
+     },
+     {
+      "t": "mc",
+      "q": "Adesso il giardino ___ verde.",
+      "o": [
+       "è",
+       "era"
+      ],
+      "a": 0,
+      "topic": "essere"
+     },
+     {
+      "t": "mc",
+      "q": "Prima le rose ___ senza foglie.",
+      "o": [
+       "erano",
+       "sono"
+      ],
+      "a": 0,
+      "topic": "imperfetto"
+     },
+     {
+      "t": "mc",
+      "q": "Adesso le rose ___ rosse e rosa.",
+      "o": [
+       "sono",
+       "erano"
+      ],
+      "a": 0,
+      "topic": "essere"
+     },
+     {
+      "t": "mc",
+      "q": "Mary e Dickon ___ semi nel giardino.",
+      "o": [
+       "hanno piantato",
+       "piantavano sempre",
+       "piantano domani"
+      ],
+      "a": 0,
+      "topic": "passato-imperfetto"
+     },
+     {
+      "t": "mc",
+      "q": "Un giorno Mary ___ una vecchia chiave.",
+      "o": [
+       "ha trovato",
+       "trovava"
+      ],
+      "a": 0,
+      "topic": "passato-imperfetto"
+     },
+     {
+      "t": "gap",
+      "q": "Prima l'erba ___ alta e gialla. (essere)",
+      "a": [
+       "era"
+      ],
+      "topic": "imperfetto"
+     },
+     {
+      "t": "mc",
+      "q": "Qual è la frase più ricca?",
+      "o": [
+       "C'è un giardino grande e segreto dietro un muro.",
+       "C'è un giardino.",
+       "C'è un giardino segreto."
+      ],
+      "a": 0,
+      "topic": "aggettivi"
+     },
+     {
+      "t": "mc",
+      "q": "Completa la frase ricca: «Mary trova una chiave vecchia ___ .»",
+      "o": [
+       "sotto le foglie",
+       "nel cielo",
+       "allegra"
+      ],
+      "a": 0,
+      "topic": "preposizioni"
+     },
+     {
+      "t": "mc",
+      "q": "Completa: «Ci sono rose rosse ___ .»",
+      "o": [
+       "vicino alla porta",
+       "tristi",
+       "sul cielo"
+      ],
+      "a": 0,
+      "topic": "preposizioni-articolate"
+     }
+    ]
+   },
+   "comprensione": [
+    {
+     "t": "tf",
+     "q": "Il giardino era della zia di Mary.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Mary trova la chiave nella sua camera.",
+     "a": false,
+     "exp": "La trova sotto le foglie, vicino a un muro."
+    },
+    {
+     "t": "tf",
+     "q": "La porta è nascosta dietro l'edera.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Quando Mary entra, il giardino è pieno di fiori.",
+     "a": false,
+     "exp": "Era grigio e sembrava morto."
+    },
+    {
+     "t": "tf",
+     "q": "Mary lavora nel giardino da sola.",
+     "a": false,
+     "exp": "Lavora con Dickon."
+    },
+    {
+     "t": "mc",
+     "q": "Che cosa dice Dickon del giardino?",
+     "o": [
+      "Non è morto, dorme.",
+      "È morto per sempre.",
+      "È troppo piccolo."
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Com'è Dickon?",
+     "o": [
+      "tranquillo e sorridente",
+      "triste e arrabbiato",
+      "vecchio e curvo"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "gs-cambia",
+   "level": "A2",
+   "levelLabel": "A2+",
+   "cap": "Una persona che cambia",
+   "title": "Mary cambia",
+   "icon": "🌸",
+   "rich": true,
+   "before": "Un posto o una persona ti hanno mai cambiato?",
+   "text": "Passano i mesi. Mary va nel giardino ogni giorno. Lavora con Dickon, corre nella brughiera, mangia con appetito. Il suo viso non è più pallido: adesso ha le guance rosse, come Martha. Anche i capelli sono più lunghi e più forti.\nMa la cosa più importante è un'altra: cambia anche il suo carattere. Prima era viziata, maleducata e sempre arrabbiata. Adesso è curiosa, gentile e allegra. Dice «grazie» a Martha e ride con Dickon. Ha degli amici, per la prima volta nella sua vita.\nAnche Martha lo nota. «Sei diversa» le dice una sera. «Prima eri sempre arrabbiata. Adesso canti!» Mary ride: «Prima non avevo niente da fare e nessuno con cui parlare. Adesso ho il giardino, ho te e ho Dickon.»\nUn giorno lo zio torna a casa dopo un lungo viaggio. Sente delle voci e delle risate dietro il muro del giardino chiuso. Apre la porta e vede i fiori, gli alberi verdi e i ragazzi che giocano. Il giardino della moglie è di nuovo vivo. Lo zio resta fermo sulla porta, senza parole.\nLo zio è un uomo alto e magro, con i capelli neri e qualche capello bianco. Ha gli occhi stanchi e tristi. Guarda Mary e le chiede: «Chi ha aperto questo giardino?» «Sono stata io» risponde Mary. «Ho trovato la chiave. Scusa.» Ma lo zio non è arrabbiato. Le prende la mano e dice piano: «Grazie. Questo era il posto preferito di mia moglie. Adesso è di nuovo bello, come una volta.» E dopo tanti anni, lo zio sorride.\n## Guarda come è scritto: una persona che cambia\n- Prima era… → «Prima era viziata, maleducata e sempre arrabbiata.»\n- Adesso è… → «Adesso è curiosa, gentile e allegra.»\n- Un esempio: → «Dice grazie a Martha e ride con Dickon.»\n- Perché è cambiata: → «Adesso ho il giardino, ho te e ho Dickon.»",
+   "glossary": [],
+   "lessico": [
+    {
+     "t": "match",
+     "prompt": "Prima e adesso: abbina",
+     "pairs": [
+      [
+       "pallido",
+       "con le guance rosse"
+      ],
+      [
+       "viziata",
+       "gentile"
+      ],
+      [
+       "arrabbiata",
+       "allegra"
+      ],
+      [
+       "sola",
+       "con degli amici"
+      ]
+     ]
+    },
+    {
+     "t": "mc",
+     "q": "«Mangia con appetito» vuol dire che…",
+     "o": [
+      "mangia volentieri e tanto",
+      "non mangia niente",
+      "mangia da sola"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "«Resta fermo, senza parole» vuol dire che lo zio…",
+     "o": [
+      "è molto sorpreso",
+      "è arrabbiato",
+      "parla tanto"
+     ],
+     "a": 0
+    },
+    {
+     "t": "gap",
+     "q": "Il contrario di «triste» è ___ .",
+     "a": [
+      "allegro"
+     ]
+    },
+    {
+     "t": "gap",
+     "q": "Il contrario di «maleducata» è ___ .",
+     "a": [
+      "educata",
+      "gentile"
+     ]
+    }
+   ],
+   "grammatica": {
+    "title": "Una persona che cambia: prima era… adesso è…",
+    "theory": "<p>Per raccontare come cambia una persona:</p><p>1. <b>Prima era…</b> (imperfetto): <i>Prima <b>era</b> viziata, maleducata e sempre arrabbiata.</i></p><p>2. <b>Adesso è…</b> (presente): <i>Adesso <b>è</b> curiosa, gentile e allegra.</i></p><p>3. <b>Un esempio</b>: <i>Dice grazie a Martha e ride con Dickon.</i></p><p>4. <b>Perché è cambiata</b>: <i>Adesso ho il giardino, ho te e ho Dickon.</i></p>",
+    "items": [
+     {
+      "t": "mc",
+      "q": "Prima Mary ___ sempre arrabbiata.",
+      "o": [
+       "era",
+       "è"
+      ],
+      "a": 0,
+      "topic": "imperfetto"
+     },
+     {
+      "t": "mc",
+      "q": "Adesso Mary ___ allegra.",
+      "o": [
+       "è",
+       "era"
+      ],
+      "a": 0,
+      "topic": "essere"
+     },
+     {
+      "t": "mc",
+      "q": "Prima Mary non ___ amici.",
+      "o": [
+       "aveva",
+       "ha"
+      ],
+      "a": 0,
+      "topic": "imperfetto"
+     },
+     {
+      "t": "mc",
+      "q": "Adesso Mary ___ le guance rosse.",
+      "o": [
+       "ha",
+       "aveva"
+      ],
+      "a": 0,
+      "topic": "avere"
+     },
+     {
+      "t": "gap",
+      "q": "Prima io non ___ niente da fare. (avere)",
+      "a": [
+       "avevo"
+      ],
+      "topic": "imperfetto"
+     },
+     {
+      "t": "mc",
+      "q": "Prima era triste, ___ adesso è allegra.",
+      "o": [
+       "ma",
+       "perché",
+       "se"
+      ],
+      "a": 0,
+      "topic": "connettivi-base"
+     },
+     {
+      "t": "mc",
+      "q": "Mary è cambiata ___ ha il giardino e degli amici.",
+      "o": [
+       "perché",
+       "ma",
+       "invece"
+      ],
+      "a": 0,
+      "topic": "connettivi-base"
+     },
+     {
+      "t": "order",
+      "words": [
+       "Prima",
+       "era",
+       "viziata",
+       "adesso",
+       "è",
+       "gentile"
+      ],
+      "a": "Prima era viziata adesso è gentile",
+      "topic": "imperfetto"
+     }
+    ]
+   },
+   "comprensione": [
+    {
+     "t": "tf",
+     "q": "Il viso di Mary è ancora pallido.",
+     "a": false,
+     "exp": "Adesso ha le guance rosse."
+    },
+    {
+     "t": "tf",
+     "q": "Mary ha degli amici per la prima volta.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Martha nota che Mary è diversa.",
+     "a": true
+    },
+    {
+     "t": "tf",
+     "q": "Lo zio è arrabbiato perché Mary ha aperto il giardino.",
+     "a": false,
+     "exp": "Dice «Grazie»."
+    },
+    {
+     "t": "mc",
+     "q": "Com'è lo zio?",
+     "o": [
+      "alto e magro, con gli occhi stanchi",
+      "basso e robusto, con la barba",
+      "giovane e allegro"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Perché il giardino è importante per lo zio?",
+     "o": [
+      "era il posto preferito di sua moglie",
+      "è il suo orto",
+      "è nuovo"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mc",
+     "q": "Che cosa fa lo zio alla fine?",
+     "o": [
+      "sorride",
+      "piange",
+      "chiude la porta"
+     ],
+     "a": 0
+    }
+   ]
+  }
+ ]
+});
+})();
+
+;
 /* js/content/verifiche.js */
 /*
  * «Verso la verifica»: materiale per prepararsi alle verifiche di classe.
